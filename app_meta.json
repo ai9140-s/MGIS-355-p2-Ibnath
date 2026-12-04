@@ -1,0 +1,204 @@
+{
+  "final_model": "Logistic regression",
+  "threshold": 0.05698836992583271,
+  "budget": 0.3,
+  "save_value": 20,
+  "discount_cost": 10,
+  "results": [
+    {
+      "model": "Dummy (nobody buys; popups at random)",
+      "popups": 1418.0,
+      "leavers_reached": 1125.0,
+      "buyers_reached": 293.0,
+      "value_$": 19573.0,
+      "train_AUC": 0.5,
+      "test_AUC": 0.5
+    },
+    {
+      "model": "Baseline (visitor type)",
+      "popups": 1418.0,
+      "leavers_reached": 1129.0,
+      "buyers_reached": 289.0,
+      "value_$": 19690.0,
+      "train_AUC": 0.563,
+      "test_AUC": 0.53
+    },
+    {
+      "model": "Logistic regression",
+      "popups": 1418.0,
+      "leavers_reached": 1329.0,
+      "buyers_reached": 89.0,
+      "value_$": 25690.0,
+      "train_AUC": 0.747,
+      "test_AUC": 0.689
+    },
+    {
+      "model": "Random forest",
+      "popups": 1418.0,
+      "leavers_reached": 1340.0,
+      "buyers_reached": 78.0,
+      "value_$": 26020.0,
+      "train_AUC": 0.922,
+      "test_AUC": 0.703
+    }
+  ],
+  "model_value": 16990,
+  "popup_share_test": 0.19026455026455028,
+  "segments": [
+    {
+      "VisitorType": "New_Visitor",
+      "test_rows": 754,
+      "train_rows": 940,
+      "buy_rate": 0.269,
+      "AUC": 0.669
+    },
+    {
+      "VisitorType": "Other",
+      "test_rows": 84,
+      "train_rows": 1,
+      "buy_rate": 0.19,
+      "AUC": 0.81
+    },
+    {
+      "VisitorType": "Returning_Visitor",
+      "test_rows": 3887,
+      "train_rows": 6664,
+      "buy_rate": 0.195,
+      "AUC": 0.69
+    }
+  ],
+  "ranges": {
+    "Administrative": [
+      0.0,
+      14.0
+    ],
+    "Administrative_Duration": [
+      0.0,
+      830.5870409259969
+    ],
+    "Informational": [
+      0.0,
+      6.0
+    ],
+    "Informational_Duration": [
+      0.0,
+      716.3899999999921
+    ],
+    "ProductRelated": [
+      0.0,
+      221.0
+    ],
+    "ProductRelated_Duration": [
+      0.0,
+      8701.142696919998
+    ],
+    "BounceRates": [
+      0.0,
+      0.2
+    ],
+    "ExitRates": [
+      0.0,
+      0.2
+    ],
+    "SpecialDay": [
+      0.0,
+      1.0
+    ]
+  },
+  "choices": {
+    "VisitorType": [
+      "New_Visitor",
+      "Other",
+      "Returning_Visitor"
+    ],
+    "OperatingSystems": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "Browser": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "Region": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "TrafficType": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "Weekend": [
+      "False",
+      "True"
+    ]
+  },
+  "features_cat": [
+    "VisitorType",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "Weekend"
+  ],
+  "features_num": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "SpecialDay"
+  ],
+  "baseline_rates": {
+    "New_Visitor": 0.23297872340425532,
+    "Other": 0.12255095332018409,
+    "Returning_Visitor": 0.10699279711884754
+  },
+  "overall_rate": 0.12255095332018409,
+  "test_rows": 4725,
+  "train_rows": 7605
+}
