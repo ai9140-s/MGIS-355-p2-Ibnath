@@ -2,7 +2,7 @@
 
 The app predicts which visitors to an online store are least likely to buy on their own, so a marketing manager can aim a limited number of discount popups at them. It serves a decision made on every visit, not a dashboard to browse.
 
-- **App:** [ADD STREAMLIT LINK]
+- **App:** https://popup-ibnath.streamlit.app/
 - **Video:** [ADD VIDEO LINK]
 
 ## Files
